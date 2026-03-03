@@ -1,0 +1,15 @@
+import java.util.Scanner;
+
+class ShareAccount {
+    private String owner;
+    private int shares;
+    private double pricePerShare;
+
+    // Initialize account
+    public ShareAccount(String owner, int shares, double price) {
+        this.owner = owner;
+        this.shares = shares;
+        this.pricePerShare = price;
+    }
+
+    // Buy shares
